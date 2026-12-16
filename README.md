@@ -12,3 +12,5 @@ API: http://localhost:5000/swagger  Web: http://localhost:4200
 - Multi-tenant RBAC (Admin/Viewer)
 - Audit log
 Built by Arhat Notey — Full Stack Developer (.NET | Angular | Azure DevOps)
+
+> Status: v0.1 in progress — architecture and starter code; runnable demo coming.
