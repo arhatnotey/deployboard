@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><title>DeployBoard</title>
+<style>body{font-family:system-ui;max-width:900px;margin:40px auto;padding:0 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{border:1px solid #ddd;border-radius:12px;padding:16px}.ok{color:#16a34a}.bad{color:#dc2626}</style></head>
+<body><h1>DeployBoard</h1><p>Production health at a glance (demo data; live K8s in v0.2).</p>
+<div class="grid" id="g"></div>
+<script>
+const data=[{name:'api',ns:'prod',ready:3,replicas:3},{name:'web',ns:'prod',ready:2,replicas:2},{name:'worker',ns:'prod',ready:0,replicas:1},{name:'pipeline: main',ns:'ci',ready:1,replicas:1}];
+document.getElementById('g').innerHTML=data.map(d=>`<div class="card"><h3>${d.name}</h3><p>${d.ns} · ${d.ready}/${d.replicas} ready</p><p class="${d.ready===d.replicas?'ok':'bad'}">${d.ready===d.replicas?'Healthy':'Degraded'}</p></div>`).join('');
+</script></body></html>

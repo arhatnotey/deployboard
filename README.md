@@ -13,4 +13,4 @@ API: http://localhost:5000/swagger  Web: http://localhost:4200
 - Audit log
 Built by Arhat Notey — Full Stack Developer (.NET | Angular | Azure DevOps)
 
-> Status: v0.1 in progress — architecture and starter code; runnable demo coming.
+> Status: v0.1 runnable demo — architecture and starter code; runnable demo coming.
