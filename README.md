@@ -1,16 +1,16 @@
 # DeployBoard
-Multi-tenant DevOps dashboard built with ASP.NET Core 8, Angular and PostgreSQL.
-Track Kubernetes deployments, pod health and CI/CD pipelines in one place.
-## Stack
-ASP.NET Core 8 | Angular 17 | PostgreSQL | Docker | GitHub Actions | Terraform (Azure) | Helm
+One dashboard for deployment and pipeline health.
+
+## Status: v0.1 demo
+What works today:
+- Static web demo (`src/deployboard-web/index.html`): health cards from demo data.
+- ASP.NET Core 8 API (`src/DeployBoard.Api`): `GET /api/deployments` returns seed data.
+
+Not built yet (roadmap): Angular UI, PostgreSQL, live Kubernetes client,
+multi-tenant RBAC/login, audit log, Terraform/Helm, Grafana metrics.
+
 ## Run locally
 docker compose up --build
-API: http://localhost:5000/swagger  Web: http://localhost:4200
-## Features
-- Deployment & pod health overview (seed data, K8s client in roadmap)
-- Pipeline run status
-- Multi-tenant RBAC (Admin/Viewer)
-- Audit log
-Built by Arhat Notey — Full Stack Developer (.NET | Angular | Azure DevOps)
+Web: http://localhost:4200  API: http://localhost:5000/api/deployments
 
-> Status: v0.1 runnable demo — architecture and starter code; runnable demo coming.
+Built by Arhat Notey — Full Stack Developer (.NET | Angular | Azure DevOps)
