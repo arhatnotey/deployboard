@@ -1,0 +1,4 @@
+services:
+  api: { build: ./src/DeployBoard.Api, ports: ["5000:8080"] }
+  web: { build: ./src/deployboard-web, ports: ["4200:80"] }
+  db: { image: postgres:16, environment: { POSTGRES_DB: deployboard, POSTGRES_USER: app, POSTGRES_PASSWORD: app }, ports: ["5432:5432"] }
